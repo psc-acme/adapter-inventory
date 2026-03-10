@@ -1,0 +1,42 @@
+{
+    "name": "psc-acme/adapter-inventory",
+    "description": "Package adapter-inventory for psc-acme organization",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\AdapterInventory\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.1",
+        "symfony/http-kernel": "^6.2",
+        "psr/cache": "^3.0",
+        "doctrine/dbal": "^4.0",
+        "symfony/lock": "^7.0",
+        "ramsey/uuid": "^4.0",
+        "psc-acme/bridge-cart": "^1.0",
+        "psc-acme/bundle-cart": "^1.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5",
+        "phpstan/phpstan-symfony": "^1.0"
+    },
+    "minimum-stability": "dev",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
